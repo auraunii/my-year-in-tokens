@@ -1,12 +1,12 @@
 # My Year in Tokens
 
-![The last frame of the example film: MY 2026 IN TOKENS](examples/cover.png)
+![The first 11 seconds of the example film: every model joins the party, then the busiest day shoots up as a tower](examples/preview.gif)
 
 **One prompt that turns your AI usage logs into a 30-second pixel-art year-end recap.**
 
 Every model you used this year joins your party on the day you first used it, and you all walk through the year together: Claude, GPT, Gemini, Kimi, Qwen, DeepSeek, GLM or anything else that keeps local history. No ranking, no race. Your wildest numbers become the jokes: your busiest day as a skyscraper, your latest prompt after midnight, every time you hit Esc, what it all would have cost at API prices, and how often you said thank you.
 
-[Watch the example (30 s, 1080p60)](examples/my-2026-in-tokens.mp4). It is the film this prompt was distilled from.
+Above: the first 11 seconds of the example film. [Download the whole film (30 s, 1080p60 MP4)](examples/my-2026-in-tokens.mp4); GitHub can't play it on the page. It is the film this prompt was distilled from.
 
 [中文说明](#中文说明)
 
@@ -44,6 +44,7 @@ If your logs can't support a level, the prompt has the agent swap in another tru
 
 - `PROMPT.md`: the prompt
 - `examples/my-2026-in-tokens.mp4`: the example film
+- `examples/preview.gif`: its first 11 seconds, for this page
 - `examples/cover.png`: its last frame
 
 ## License
@@ -58,7 +59,7 @@ MIT. Use it, change it, share what you make.
 
 今年用过的每个模型，都会在你第一次用它的那天加入队伍，陪你走完这一年。Claude、GPT、Gemini、Kimi、通义、DeepSeek、GLM，只要本机有记录都算。不排名，也不比赛。你最夸张的数字会变成笑点：最忙的一天画成摩天楼，半夜最晚的一次提问，按了多少次 Esc，按 API 价格算要花多少钱，还有你说了多少次谢谢。
 
-示例成片在 [examples/my-2026-in-tokens.mp4](examples/my-2026-in-tokens.mp4)（30 秒，1080p60）。这段提示词就是从它总结出来的。
+最上面的动图是示例成片的前 11 秒。完整成片在 [examples/my-2026-in-tokens.mp4](examples/my-2026-in-tokens.mp4)（30 秒，1080p60），GitHub 网页上放不了，要下载来看。这段提示词就是从它总结出来的。
 
 ### 用法
 
